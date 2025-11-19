@@ -1,0 +1,235 @@
+{
+  "id": "proj_sample01",
+  "name": "AI 汽车设计 Prompt 包",
+  "type": "prompt-pack",
+  "typeIcon": "📦",
+  "typeName": "Prompt 包",
+  "description": "专注于汽车外观设计的 AI Prompt 合集，包含从概念到细节的全套提示词",
+  "status": "in-progress",
+  "createdAt": "2024-11-15T08:00:00Z",
+  "updatedAt": "2024-11-19T15:30:00Z",
+  "targetLaunchDate": "2024-12-15",
+  "metadata": {
+    "platform": "Gumroad",
+    "estimatedPrice": "$29",
+    "tags": ["prompt", "automotive", "design", "ai"]
+  },
+  "progress": {
+    "total": 30,
+    "completed": 14,
+    "percentage": 46.67
+  },
+  "phases": [
+    {
+      "name": "产品打磨",
+      "tasks": [
+        {
+          "id": 1,
+          "text": "确定 Prompt 包主题和目标用户",
+          "completed": true,
+          "completedAt": "2024-11-15T10:30:00Z",
+          "notes": "聚焦汽车外观设计，目标用户为汽车设计师和爱好者"
+        },
+        {
+          "id": 2,
+          "text": "收集和整理 10-50 个高质量 Prompt",
+          "completed": true,
+          "completedAt": "2024-11-16T14:20:00Z",
+          "notes": "已收集35个 Prompt，涵盖概念、渲染、细节等方面"
+        },
+        {
+          "id": 3,
+          "text": "测试每个 Prompt 的效果",
+          "completed": true,
+          "completedAt": "2024-11-17T16:45:00Z"
+        },
+        {
+          "id": 4,
+          "text": "编写使用说明和示例",
+          "completed": true,
+          "completedAt": "2024-11-18T11:20:00Z"
+        },
+        {
+          "id": 5,
+          "text": "设计 Prompt 分类和组织结构",
+          "completed": true,
+          "completedAt": "2024-11-18T15:00:00Z"
+        },
+        {
+          "id": 6,
+          "text": "准备 Demo 截图和效果展示",
+          "completed": true,
+          "completedAt": "2024-11-19T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "name": "营销准备",
+      "tasks": [
+        {
+          "id": 7,
+          "text": "撰写产品介绍和卖点",
+          "completed": true,
+          "completedAt": "2024-11-19T11:00:00Z"
+        },
+        {
+          "id": 8,
+          "text": "设计产品封面/缩略图",
+          "completed": true,
+          "completedAt": "2024-11-19T13:45:00Z"
+        },
+        {
+          "id": 9,
+          "text": "准备社交媒体推广素材",
+          "completed": false,
+          "priority": "high"
+        },
+        {
+          "id": 10,
+          "text": "录制产品演示视频（可选）",
+          "completed": false
+        },
+        {
+          "id": 11,
+          "text": "撰写销售页文案",
+          "completed": true,
+          "completedAt": "2024-11-19T15:30:00Z"
+        }
+      ]
+    },
+    {
+      "name": "定价策略",
+      "tasks": [
+        {
+          "id": 12,
+          "text": "研究竞品定价",
+          "completed": true,
+          "completedAt": "2024-11-16T10:00:00Z",
+          "notes": "类似产品定价区间 $19-$49"
+        },
+        {
+          "id": 13,
+          "text": "确定定价策略（单次/订阅）",
+          "completed": true,
+          "completedAt": "2024-11-16T14:30:00Z",
+          "notes": "采用单次购买模式，定价 $29"
+        },
+        {
+          "id": 14,
+          "text": "设置早鸟价或限时优惠",
+          "completed": true,
+          "completedAt": "2024-11-17T09:00:00Z",
+          "notes": "前50位购买者享受 $19 早鸟价"
+        },
+        {
+          "id": 15,
+          "text": "准备分层定价方案（可选）",
+          "completed": true,
+          "completedAt": "2024-11-17T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "name": "平台上架",
+      "tasks": [
+        {
+          "id": 16,
+          "text": "选择发布平台（Gumroad/Lemon Squeezy等）",
+          "completed": true,
+          "completedAt": "2024-11-15T16:00:00Z",
+          "notes": "选择 Gumroad"
+        },
+        {
+          "id": 17,
+          "text": "注册并设置支付账户",
+          "completed": false,
+          "priority": "high",
+          "dueDate": "2024-11-25"
+        },
+        {
+          "id": 18,
+          "text": "上传产品文件",
+          "completed": false
+        },
+        {
+          "id": 19,
+          "text": "填写产品页面信息",
+          "completed": false
+        },
+        {
+          "id": 20,
+          "text": "设置交付方式（下载/邮件）",
+          "completed": false
+        },
+        {
+          "id": 21,
+          "text": "测试购买流程",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "name": "发布推广",
+      "tasks": [
+        {
+          "id": 22,
+          "text": "在社交媒体发布（Twitter/小红书/公众号）",
+          "completed": false,
+          "priority": "high"
+        },
+        {
+          "id": 23,
+          "text": "发布到产品社区（ProductHunt/V2EX等）",
+          "completed": false
+        },
+        {
+          "id": 24,
+          "text": "邮件通知订阅者",
+          "completed": false
+        },
+        {
+          "id": 25,
+          "text": "在相关论坛/群组分享",
+          "completed": false
+        },
+        {
+          "id": 26,
+          "text": "联系 KOL 或媒体推广（可选）",
+          "completed": false
+        },
+        {
+          "id": 31,
+          "text": "联系汽车设计社区推广",
+          "completed": false,
+          "custom": true,
+          "priority": "medium"
+        }
+      ]
+    },
+    {
+      "name": "售后运营",
+      "tasks": [
+        {
+          "id": 27,
+          "text": "设置客户支持渠道",
+          "completed": false
+        },
+        {
+          "id": 28,
+          "text": "收集用户反馈",
+          "completed": false
+        },
+        {
+          "id": 29,
+          "text": "准备产品更新计划",
+          "completed": false
+        },
+        {
+          "id": 30,
+          "text": "持续优化和迭代",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}
