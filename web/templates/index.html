@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品发布管家 - 项目列表</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-title">📋 产品发布管家</div>
+        <div class="header-actions">
+            <button class="btn btn-primary" onclick="openNewProjectDialog()">
+                ➕ 新建产品
+            </button>
+        </div>
+    </header>
+
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="in-progress">进行中</button>
+        <button class="filter-btn" data-filter="completed">已完成</button>
+    </div>
+
+    <div id="projects-container">
+        <div class="loading">
+            <div class="spinner"></div>
+            <p>加载中...</p>
+        </div>
+    </div>
+
+    <!-- 新建项目对话框 -->
+    <dialog id="new-project-dialog">
+        <div class="dialog-header">
+            <h2 class="dialog-title">创建新产品</h2>
+        </div>
+        <form id="new-project-form">
+            <div class="dialog-content">
+                <div class="form-group">
+                    <label class="form-label" for="project-name">
+                        产品名称 <span style="color: var(--danger-color)">*</span>
+                    </label>
+                    <input
+                        type="text"
+                        id="project-name"
+                        name="name"
+                        class="form-control"
+                        placeholder="例如：AI 设计 Prompt 包"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="project-type">
+                        产品类型 <span style="color: var(--danger-color)">*</span>
+                    </label>
+                    <select
+                        id="project-type"
+                        name="type"
+                        class="form-control"
+                        required
+                    >
+                        <option value="">请选择产品类型</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="project-description">
+                        简短描述
+                    </label>
+                    <textarea
+                        id="project-description"
+                        name="description"
+                        class="form-control"
+                        placeholder="简单描述你的产品..."
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="target-date">
+                        目标上线日期
+                    </label>
+                    <input
+                        type="date"
+                        id="target-date"
+                        name="targetLaunchDate"
+                        class="form-control"
+                    >
+                </div>
+            </div>
+
+            <div class="dialog-footer">
+                <button type="button" class="btn" onclick="closeDialog('new-project-dialog')">
+                    取消
+                </button>
+                <button type="submit" class="btn btn-primary">
+                    创建
+                </button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

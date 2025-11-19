@@ -1,0 +1,13 @@
+# Web 框架
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# CLI 工具
+click>=8.1.0
+rich>=13.0.0
+
+# 配置和环境
+python-dotenv>=1.0.0
+
+# 日期处理
+python-dateutil>=2.8.0
